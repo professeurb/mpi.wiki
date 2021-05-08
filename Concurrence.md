@@ -7,10 +7,16 @@
 
 > Les concepts sont illustrés sur des schémas de synchronisation classiques&nbsp;: rendez-vous, producteur-consommateur. Les étudiants sont également sensibilisés au non-déterminisme et aux problèmes d’interblocage et d’équité d’accès, illustrables sur le problème classique du dîner des philosophes.
 
-# Liens utiles
+# Documentation
 
 ## Bibliothèques
 ### `pthread`
   * [Présentation détaillée à CMU](https://www.cs.cmu.edu/afs/cs/academic/class/15492-f07/www/pthreads.html)
 ### `Thread`
 * [API](https://ocaml.org/api/Thread.html)
+  
+## Notions diverses
+* [Algorithme de Peterson](https://fr.wikipedia.org/wiki/Algorithme_de_Peterson) ([en](https://en.wikipedia.org/wiki/Peterson%27s_algorithm))
+* [Algorithme de la boulangerie](https://fr.wikipedia.org/wiki/Algorithme_de_la_boulangerie) ([en](https://en.wikipedia.org/wiki/Lamport%27s_bakery_algorithm)), [article original](http://lamport.azurewebsites.net/pubs/bakery.pdf)
+* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/), en particulier la partie sur la concurrence.
+* [Producer-consumer](https://en.wikipedia.org/wiki/Producer–consumer_problem)
