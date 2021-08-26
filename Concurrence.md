@@ -15,8 +15,25 @@
 ### `Thread`
 * [API](https://ocaml.org/api/Thread.html)
   
+Dans `utop`, il faut
+```ocaml
+#thread ;;
+#require "threads.posix" ;;
+```
+
 ## Notions diverses
+
 * [Algorithme de Peterson](https://fr.wikipedia.org/wiki/Algorithme_de_Peterson) ([en](https://en.wikipedia.org/wiki/Peterson%27s_algorithm))
 * [Algorithme de la boulangerie](https://fr.wikipedia.org/wiki/Algorithme_de_la_boulangerie) ([en](https://en.wikipedia.org/wiki/Lamport%27s_bakery_algorithm)), [article original](http://lamport.azurewebsites.net/pubs/bakery.pdf)
-* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/), en particulier la partie sur la concurrence.
-* [Producer-consumer](https://en.wikipedia.org/wiki/Producer–consumer_problem)
+* [Schéma producteur-consommateur](https://en.wikipedia.org/wiki/Producer–consumer_problem) (voir aussi le [Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf) et le [Little Book](https://greenteapress.com/wp/semaphores/))
+
+## Développements possibles
+
+* [Problème du consensus](https://fr.wikipedia.org/wiki/Problème_du_consensus) ([en](https://en.wikipedia.org/wiki/Consensus_(computer_science)))
+* [Problème des généraux byzantins](https://fr.wikipedia.org/wiki/Problème_des_généraux_byzantins) ([en](https://en.wikipedia.org/wiki/Byzantine_fault))
+* ["The Byzantine Generals Problem"](https://www.microsoft.com/en-us/research/publication/byzantine-generals-problem/?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Flamport%2Fpubs%2Fbyz.pdf), article de Lamport
+  
+## Lectures
+
+* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/), en particulier la partie sur la concurrence ([introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf)).
+* [The Little Book of Semaphores](https://greenteapress.com/wp/semaphores/)
